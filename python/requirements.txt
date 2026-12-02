@@ -1,0 +1,5 @@
+numpy>=1.24
+pygame>=2.1.3
+sounddevice>=0.4.6
+soundfile>=0.12.1
+miniaudio>=1.61  # MP3 decoder, used when the libsndfile bundled with soundfile has no MPEG support
